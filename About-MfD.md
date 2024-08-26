@@ -12,7 +12,7 @@ Output aimed for?
 * Audial Art
 * Coding Projects
 
-Expertises learning?
+Expertises in learning?
 * Gaming
 * Coding
 * Medicine
