@@ -2,7 +2,7 @@ What is MfD?
 
 When established?
 
-What for?
+What is MfD for?
 
 Member count?
 
@@ -12,7 +12,7 @@ Output aimed for?
 * Audial Art
 * Coding Projects
 
-Expertises in learning?
+Expertises (in progress of learning)?
 * Gaming
 * Coding
 * Medicine
